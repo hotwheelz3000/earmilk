@@ -1,6 +1,24 @@
 {
-  "updated": "Dec 6, 2026 12:02 AM PT",
+  "updated": "Dec 6, 2026 01:01 AM PT",
   "posts": [
+    {
+      "artist": "WODD",
+      "song": "A Little Game",
+      "genre": "Electronic",
+      "date": "Dec 6",
+      "sort_date": "20261206",
+      "url": "https://earmilk.com/2026/12/05/wodd-explores-electronic-tension-and-playful-energy-on-new-single-a-little-game/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/dd/70/22dd700c-eb8e-0258-639b-5f7932231a8e/612891195415.jpg/400x400bb.jpg"
+    },
+    {
+      "artist": "Zander, an American",
+      "song": "Pure Blue Sky",
+      "genre": "Hip-Hop",
+      "date": "Dec 6",
+      "sort_date": "20261206",
+      "url": "https://earmilk.com/2026/12/05/zander-an-american-explores-a-refreshing-soundscape-of-self-discovery-on-pure-blue-sky/",
+      "artwork": "https://cdn-images.dzcdn.net/images/cover/cd147cd13b443244740a10d44ce63257/500x500-000000-80-0-0.jpg"
+    },
     {
       "artist": "Meriwether",
       "song": "More Than A Memory",
