@@ -1,6 +1,24 @@
 {
-  "updated": "Dec 4, 2026 09:01 PM PT",
+  "updated": "Dec 5, 2026 05:03 PM PT",
   "posts": [
+    {
+      "artist": "Meriwether",
+      "song": "More Than A Memory",
+      "genre": "Indie",
+      "date": "Dec 5",
+      "sort_date": "20261205",
+      "url": "https://earmilk.com/2026/12/05/meriwether-explores-the-possibility-of-something-more-in-new-release-more-than-a-memory/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/dc/ae/92dcaea7-a6f7-0aa8-7b59-9078e4ea557e/711209693190.png/400x400bb.jpg"
+    },
+    {
+      "artist": "Kai King",
+      "song": "must be on your mind",
+      "genre": "Pop/Rock",
+      "date": "Dec 5",
+      "sort_date": "20261205",
+      "url": "https://earmilk.com/2026/12/05/kai-king-captures-love-at-first-sight-on-must-be-on-your-mind/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/2a/6d/482a6d76-63ec-bccc-171b-8f699341902b/708208633203_cover.jpg/400x400bb.jpg"
+    },
     {
       "artist": "Libby Dietrix",
       "song": "My, Oh My",
