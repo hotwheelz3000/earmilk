@@ -1,0 +1,32 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "endpoints": [
+    {
+      "type": "tailscale",
+      "tag": "ts-ep"
+    }
+  ],
+  "inbounds": [
+    {
+      "type": "tun",
+      "address": ["172.18.0.1/30"],
+      "auto_route": true,
+      "loopback_address": ["10.7.0.1"],
+      "route_address": [
+        "10.7.0.1/32",
+        "100.64.0.0/10",
+        "fd7a:115c:a1e3::/48"
+      ]
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_cidr": ["100.64.0.0/10", "fd7a:115c:a1e3::/48"],
+        "outbound": "ts-ep"
+      }
+    ]
+  }
+}
