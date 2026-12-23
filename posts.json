@@ -1,6 +1,15 @@
 {
-  "updated": "Dec 22, 2026 05:01 PM PT",
+  "updated": "Dec 22, 2026 06:02 PM PT",
   "posts": [
+    {
+      "artist": "Kylie Dewees",
+      "song": "49/51",
+      "genre": "Alt-Pop",
+      "date": "Dec 23",
+      "sort_date": "20261223",
+      "url": "https://earmilk.com/2026/12/22/kylie-dewees-explores-romantic-uncertainty-on-new-single-49-51/",
+      "artwork": "https://cdn-images.dzcdn.net/images/cover/7e7d25ee32e872f7ee357ad7e51deb28/500x500-000000-80-0-0.jpg"
+    },
     {
       "artist": "Casey Wells",
       "song": "Endless Cup",
@@ -27,6 +36,33 @@
       "sort_date": "20261222",
       "url": "https://earmilk.com/2026/12/22/cinzia-finds-a-message-of-hope-on-new-single-dont-look-back/",
       "artwork": "https://earmilk.com/wp-content/uploads/2026/12/Cinzia.jpg"
+    },
+    {
+      "artist": "Anastave",
+      "song": "The Altar",
+      "genre": "Electronic",
+      "date": "Dec 22",
+      "sort_date": "20261222",
+      "url": "https://earmilk.com/2026/12/22/anastave-brings-a-defiant-edge-to-hypnotic-new-single-the-altar/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/aa/ff/a0aaffb2-b8ba-a5a8-7437-90a34ee2e236/artwork.jpg/400x400bb.jpg"
+    },
+    {
+      "artist": "Lenush Saf",
+      "song": "Heartless",
+      "genre": "Pop",
+      "date": "Dec 22",
+      "sort_date": "20261222",
+      "url": "https://earmilk.com/2026/12/22/lenush-saf-shows-a-different-side-on-new-single-heartless-video/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/7f/36/827f36aa-43a2-bc30-0b8b-3d33dd81488d/885288104608.jpg/400x400bb.jpg"
+    },
+    {
+      "artist": "Pappy Thrill",
+      "song": "Make Money",
+      "genre": "Afrobeats",
+      "date": "Dec 22",
+      "sort_date": "20261222",
+      "url": "https://earmilk.com/2026/12/22/pappy-thrill-shares-energetic-new-single-make-money/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/f1/90/10f190d6-be51-838c-b212-19c37986e97e/5063904337318_cover.jpg/400x400bb.jpg"
     },
     {
       "artist": "SONATAHH",
