@@ -1,6 +1,24 @@
 {
-  "updated": "Dec 28, 2026 12:01 PM PT",
+  "updated": "Dec 28, 2026 01:01 PM PT",
   "posts": [
+    {
+      "artist": "Rulers",
+      "song": "Winter Break",
+      "genre": "Indie Pop",
+      "date": "Dec 28",
+      "sort_date": "20261228",
+      "url": "https://earmilk.com/2026/12/28/rulers-takes-a-different-route-on-new-single-winter-break/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/0b/56/5e0b5650-405a-7470-72d5-1d901770468b/885000599736.png/400x400bb.jpg"
+    },
+    {
+      "artist": "Vythess",
+      "song": "Shape of You",
+      "genre": "Alt-Pop",
+      "date": "Dec 28",
+      "sort_date": "20261228",
+      "url": "https://earmilk.com/2026/12/28/vythess-unveils-personal-new-single-shape-of-you-video/",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/25/00/b525000a-a74e-0b7b-2210-d1748620d990/8721026085568_cover.jpg/400x400bb.jpg"
+    },
     {
       "artist": "Kylie Dewees",
       "song": "49/51",
